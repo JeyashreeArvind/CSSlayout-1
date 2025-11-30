@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout</title>
+<link rel="stylesheet" href="LayoutStyle.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+.home-header{
+    width: 100%;
+}
+.site-footer{
+    width:98.7%;
+}
+.bookcard-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px; 
+    max-width:1400px;
+    height: 1200px;
+    margin:auto; /* Center the container on the page */
+    padding: 50px;
+    background-color: rgba(217, 190, 213, 0.918);
+    margin-top: 0;
+}
+
+.bookcard {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,1);
+    overflow: hidden; /* Ensures image corners are rounded with card */
+    display: flex;
+    flex-direction: column; /* Stacks image, content vertically */
+    height: 600px;/* Ensures all cards in a row have equal height */
+    align-items: center;
+    justify-content: center;
+    width:400px;
+}
+.bookcard img {
+    width: 100%;
+    height: 300px; /* Maintain aspect ratio */
+    object-fit: cover; /* Ensures image covers the area nicely */
+    border-radius: 10px;
+}
+
+.bookcard-content {
+    padding: 15px;
+    flex-grow: 1; /* Allows content area to grow and push button to bottom */
+    display: flex;
+    flex-direction: column;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    line-height: 1.5;
+}
+.bookcard-content p{
+    font-size: larger;
+}
+.heading{
+display: inline-block;
+ text-align: center;
+ background-color:rgba(217, 190, 213, 0.918) ;
+ margin-top: 0;
+ color: black;
+ width: 100%;
+}
+.book-button {
+    display: inline-block;
+    padding: 10px 10px;
+    background-color: #7d256b;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    width:100px;
+    margin-left: 150px;
+    height: 30px;
+    font-weight: bolder;
+    font-size: larger;
+
+}
+</style>
+</head>
+<body>
+<header class="home-header">
+    <div class="image-icon">
+    <img src="bueaty_lg2-removebg-preview.png" width="120px" alt="logo"></div>
+        <nav class="navbar">
+            <a href="main.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Portfolio</a>
+            <a href="About.html">About Us</a>
+            <a href="contact.html">Contact </a>
+        </nav>
+        <div class="search-container">
+            <input type="search" placeholder="Search... " class="search-input">
+            <i class="fas fa-search search-icon"></i> 
+        </div> 
+        <div class="user-icon">
+        <a href="signup.html" target="_blank">
+        <i class="fa-solid fa-user" style="color: white;"  id="userIcon"></i></a>
+    </div>   
+    </header>
+    <div class="navigation-container"><a href="main.html" class="nav-button left-arrow">  </a><a href="gallery.html" class="nav-button right-arrow">  </a></div>   
+    <div class="heading">
+        <h1>SERVICES</h1>
+    </div>
+    <div class="bookcard-container">
+    <div class="bookcard">
+        <img src="bride new.jpg" alt="bridenew">
+        <div class="bookcard-content">
+            <h1>Bridal Makeup</h1>
+            <p>An Exceptional bridal makeup,Hairdressing, outfit, and jewellery make you look dazzling on life's unforgettable day at the wedding.</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    <div class="bookcard">
+        <img src="party n.jpg" alt="party">
+        <div class="bookcard-content">
+            <h1>Party Makeup</h1>
+            <p>parties play a significant role in every woman life. females are over the moon and pen down plans to get ready ideally</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    <div class="bookcard">
+        <img src="saree drap.jpg" alt="Card image 1">
+        <div class="bookcard-content">
+            <h1>Saree draping</h1>
+            <p>the ethnic and most prevalent traditional wear for any indian woman is the saree. every indian woman loves to drape a saree.</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    <div class="bookcard">
+        <img src="hair brid.jpg" alt="Card image 1">
+        <div class="bookcard-content">
+            <h1>Hairstyling</h1>
+            <p>holding hands with a professional hairstylist is essential. whether it's a wedding, party, or updating looks. a hairstylist helps you.</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    <div class="bookcard">
+        <img src="bridel3.jpeg" alt="Card image 1">
+        <div class="bookcard-content">
+            <h1>bridal makeup family package</h1>
+            <p>a wedding is an extraordinary occasion and the most awaited day for any individual in life. weddings indeed trigger.</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    <div class="bookcard">
+        <img src="party n2.jpg" alt="Card image 1">
+        <div class="bookcard-content">
+            <h1>party makeup bulk package</h1>
+            <p>makeup adds beauty to life and is an indispensable part of women's life. women have been more conscious about.</p>
+            <a href="scheduleyourservices.html" class="book-button">Book Now</a>
+        </div>
+    </div>
+    </div>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="main.html">Home</a></li><br>
+                <li><a href="About.html">About</a></li><br>
+                <li><a href="services.html">Services</a></li><br>
+                <li><a href="gallery.html">Portfolio</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#service1">Mission</a></li><br>
+                <li><a href="#service2">Interation</a></li><br>
+                <li><a href="#service3">Features</a></li><br>
+                <li><a href="#service4">Pricing</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Other Links</h3>
+            <ul>
+                <li><a href="#terms">Blog</a></li><br>
+                <li><a href="#privacy">Testimonials</a></li><br>
+                <li><a href="#careers">Privacy Policy</a></li><br>
+                <li><a href="#support">Cancellation</a></li><br>
+            </ul>
+        </div>
+<div class="footer-section contact">
+            <h3>Contact info</h3>
+            <p> <i class="fa fa-map-marker"></i>  8-2-686/DR/9, Banjara Hills, Hyderabad,Telangana 500034</p>
+            <p><a href="mailto:info@example.com"><i class="fas fa-envelope"></i>    bookingmyna@gmail.com</a></p>
+            <p><a href="tel:+15551234567"> <i class="fa fa-phone"></i>  +1 (555) 123-4567</a></p>
+           </div>
+           <p>_______________________________________________________________________________________________________________________________________________________________________</p>
+      <div class="footer-lastsection">
+        <div class="footer-left"><p>&copy 2008 - 2025 Makeover Booking Service. All Rights Reserved</p> </div>
+        <div class="footer-right"><i class="fab fa-instagram-square" style="color: white;font-size: xx-large;"></i></a>
+        <a href="twitter.com" style="color: white;" target="_blank" aria-label="Twitter"><i class="fab fa-twitter" style="font-size: 28px;"></i></a>
+        <a href="instagram.com" style="color:white;font-size: xx-large;" target="_blank" aria-label="Instagram"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="facebook.com" style="color: white;font-size: xx-large;"  target="_blank" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a></div>
+    </div>
+    </div>
+</footer>
+    
+</body>
+</html>

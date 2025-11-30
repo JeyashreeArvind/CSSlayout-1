@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout</title>
+    <link rel="stylesheet" href="LayoutStyle.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+.full-container{
+display: flex;
+flex-direction: column;
+background-color: rgb(227, 197, 227);
+width:95%;
+height:1200px;
+color: black;
+}
+.contact-container{
+display:flex;
+flex-wrap: wrap;
+background-color: #E877CF; 
+height:400px;
+border-radius: 20px;
+align-items: center;
+justify-content: space-between;
+width: 95%;
+margin-left: 20px;
+margin-right: 10px;
+
+}
+.contact-section{
+padding:20px 50px 50px 30px;
+margin:0;
+font-size: x-large;
+}
+.map-container{
+display: flex;
+flex-wrap: wrap;
+width: 100%;
+justify-content: center;
+align-items: center;
+gap:40px;
+}
+.sendform{
+    display: flex;
+    flex-direction: column;
+    font-size: xx-large;
+    color: black;
+}
+.input-field {
+        margin-bottom: 25px;
+        position: relative;
+        font-size: x-large;
+        width:600px;
+    }
+       .input-field input {
+        width: 100%;
+        border: none;
+        border-bottom: 2px solid #333;
+        padding: 12px 0;
+        font-size: 16px;
+        outline: none;
+        background: transparent;
+    }
+    .name-field{
+        display:flex;
+        flex-wrap: nowrap;
+        width: 600px;
+        justify-content: space-between;
+    }
+    
+.mapview{
+    border: none;
+    padding: 30px;
+}
+.send-btn{
+        background: #585ce1;
+        color: #fff;
+        padding: 12px;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        border-radius: 4px;
+        margin-top: 10px;
+        width: 150px;
+        height: 50px;
+    }
+
+
+</style>
+</head>
+<body>
+<header class="home-header">
+    <div class="image-icon">
+    <img src="bueaty_lg2-removebg-preview.png" width="120px" alt="logo"></div>
+        <nav class="navbar">
+            <a href="main.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Portfolio</a>
+            <a href="About.html">About Us</a>
+            <a href="#contact">Contact </a>
+        </nav>
+        <div class="search-container">
+            <input type="search" placeholder="Search... " class="search-input">
+            <i class="fas fa-search search-icon"></i> 
+        </div> 
+        <div class="user-icon">
+        <a href="signup.html" target="_blank">
+        <i class="fa-solid fa-user" style="color: white;"  id="userIcon"></i></a>
+    </div>   
+    </header>
+    <div class="navigation-container"><a href="About.html" class="nav-button left-arrow">  </a><a href="bridalpackages.html" class="nav-button right-arrow">  </a></div>   
+    <div class="full-container">
+    <h1 style="text-align: center;">CONTACT</h1>
+    <div class="contact-container">
+    <div class="contact-section">
+    <h1>Address</h1>
+    <p> <i class="fa fa-map-marker"></i> 8-2-686/DR/9, Banjaras Hills,<br><br> Hyderabad, Telangana 500034.</p>
+    </div>
+     <div class="contact-section">
+    <h1>Contact</h1>
+    <p><i class="fa fa-phone"></i> Phone:07674083778</p>
+    <p><i class="fas fa-envelope"></i> Email: bookingmyna@gmail.com</p>
+     </div>
+     <div class="contact-section">
+    <h1>Business Hours</h1>
+    <p>&#x1F552; &nbsp;&nbsp;&nbsp; Mon - Fri&nbsp;&nbsp;&nbsp;9.00 Am - 5.00 Pm</p>
+    <p>&#x1F552; &nbsp;&nbsp;&nbsp; Saturday &nbsp;&nbsp;&nbsp;8.00 Am - 4.00 Pm</p>
+    <p>&#x1F552; &nbsp;&nbsp;&nbsp; Sunday&nbsp;&nbsp;&nbsp;Closed</p>
+     </div>
+    </div>
+    <h1 style="text-align: center;">Reach Us</h1>
+    <div class="map-container">
+    <div class="sendform">
+    <form>      
+                <div class="input-field">
+                <div class="name-field">
+                <label>First Name</label>
+                <input type="name">
+                <label>Last Name</label>
+                <input type="name">
+            </div></div>
+            <div class="input-field">
+                <label>Email</label>
+                <input type="email">
+            </div>
+            <div class="input-field">
+                <label>Message</label>
+                <input type="message">
+            </div>
+            <button class="send-btn">Send</button>
+        </form>
+    </div>
+    <div class="mapview">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15227.835438124903!2d78.4278475910354!3d17.413761885643673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb976b7df12705%3A0x6a797fc01342d573!2sSpace%20-%20Banjara%20Hills%2C%20Hyderabad!5e0!3m2!1sen!2sin!4v1764485006164!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    </div>
+    </div>
+
+   <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li><br>
+                <li><a href="#about">About</a></li><br>
+                <li><a href="#services">Services</a></li><br>
+                <li><a href="#portfolio">Portfolio</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#service1">Mission</a></li><br>
+                <li><a href="#service2">Interation</a></li><br>
+                <li><a href="#service3">Features</a></li><br>
+                <li><a href="#service4">Pricing</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Other Links</h3>
+            <ul>
+                <li><a href="#terms">Blog</a></li><br>
+                <li><a href="#privacy">Testimonials</a></li><br>
+                <li><a href="#careers">Privacy Policy</a></li><br>
+                <li><a href="#support">Cancellation</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contact info</h3>
+            <p> <i class="fa fa-map-marker"></i>  8-2-686/DR/9, Banjara Hills, Hyderabad,Telangana 500034</p>
+            <p><a href="mailto:info@example.com"><i class="fas fa-envelope"></i>    bookingmyna@gmail.com</a></p>
+            <p><a href="tel:+15551234567"> <i class="fa fa-phone"></i>  +1 (555) 123-4567</a></p>
+           </div>
+           <p>_______________________________________________________________________________________________________________________________________________________________________</p>
+      <div class="footer-lastsection">
+        <div class="footer-left"><p>&copy 2008 - 2025 Makeover Booking Service. All Rights Reserved</p> </div>
+        <div class="footer-right"><i class="fab fa-instagram-square" style="color: white;font-size: xx-large;"></i></a>
+        <a href="twitter.com" style="color: white;" target="_blank" aria-label="Twitter"><i class="fab fa-twitter" style="font-size: 28px;"></i></a>
+        <a href="instagram.com" style="color:white;font-size: xx-large;" target="_blank" aria-label="Instagram"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="facebook.com" style="color: white;font-size: xx-large;"  target="_blank" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a></div>
+    </div>
+    </div>
+</footer>
+    
+</body>
+</html>

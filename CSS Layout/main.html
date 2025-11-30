@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout</title>
+    <link rel="stylesheet" href="LayoutStyle.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+html{
+    font-family:'Roboto';
+    color:white;
+}
+body{
+text-transform: capitalize;
+}
+
+.home-header{
+  background-color: #583150;
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  height:120px;
+  border-radius: 5px;
+  position: relative;
+  width:100%;
+}
+.navbar a{
+    color:white;
+    font-weight: bolder;
+    font-size: larger;
+    text-decoration: none;
+    padding-left: 20px;
+    padding: 20px;
+}
+.search-container {
+        position: relative;
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+    }
+
+    .search-input {
+        border: 1px solid #ccc;
+        border-radius: 10px; 
+        padding: 15px 15px 5px 20px; 
+        outline: none; 
+        font-size: 24px;
+    }
+
+    .search-icon {
+        position: absolute;
+        right: 10px;
+        color: #888;
+        font-size: 30px;
+    }
+    
+.user-icon {
+    font-size: 32px;
+    color: white;
+}
+.user-icon-container {
+    cursor: pointer;
+}
+
+.container {
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    max-width: 100%; 
+    margin: 0 auto; 
+    background-color: #E877CF; 
+    height:320px;
+}
+
+.content-area {
+    flex: 1 1 60%; 
+    padding-right: 20px;
+    padding-left: 30px; 
+}
+.content-area1{
+    flex: 1 1 55%; 
+    padding-right: 20px;
+    padding-left: 30px;
+    color: black; font-size: larger;
+}
+.content-area h2{
+    font-weight: bolder;
+    font-size:40px;
+}
+.image-area {
+    flex: 1 1 40%; 
+    max-width: 40%; 
+    margin:20px;
+}
+
+.image-area img {
+    width: 100%; 
+    height: 320px;
+    display: block; 
+}
+.flex-container {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-around; 
+    width: 100%;
+    margin: 0 auto; 
+    max-width: 1200px;
+    border:2px solid white;
+    gap: 20px;   
+}
+.container3{
+display: flex;
+width:100%;
+height:auto;
+background-color:rgb(227, 197, 227);
+align-items: center;
+justify-content: center;
+}
+.container2{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    width:50%;
+    justify-content: space-around;
+    border:2px solid white;
+    background-color: white;
+    gap:30px;
+}
+.box1{
+    margin-top: 20px;
+    width:700px;
+    height:450px;
+    display:flex;
+    flex-direction: column;
+    padding-left: 50px;
+    box-sizing: border-box;
+}
+.box {
+    width:23%;
+    height: 300px; 
+    display: flex;
+    justify-content:center; 
+    align-items: center; 
+    text-align: center;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+.mybutton{
+ border-radius: 10px;
+ border: none;
+ background-color: white;
+ color: black;
+ text-decoration: none;
+ font-weight: bolder;
+ font-size: large;
+ width:100px;
+ height:40px;
+padding: 10px;
+}
+.text-box1 {
+    background-color: #5cd9e5;
+    border: 1px solid #dddd;
+    color: black;
+
+}
+
+.text-box {
+    background-color: #5cd9e5;
+    border: 1px solid #dddd;
+    color: black;
+
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.container1{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    width: 100%; 
+    background-color: #E877CF; 
+    height:320px;
+    border-radius: 10px;
+}
+.image-area1 {
+    flex: 1 1 45%; 
+    max-width: 60%; 
+    padding-right: 100px;
+}
+.image-area2 {
+    flex: 1 1 20%; 
+    max-width: 800px;
+    padding-left: 100px;
+}
+.image-area1 img {
+    width: 100%; 
+    height: 320px;
+    display: block;
+}
+.image-area2 img {
+    width: 100%; 
+    height: 320px;
+    display: block; 
+    margin-left: 0;
+    transform: scale(1.2);
+
+}
+.mybutton2{
+    background-color:lightgrey;
+    color: black;
+    border-radius: 5px;
+    border:none;
+    width:200px;
+    height: 60px;
+    font-size: larger;font-weight: bolder;
+}
+.card-container{
+display: flex;
+margin-top:0;
+margin-bottom: 0;
+padding-bottom: 50px;
+width:100%;
+justify-content: space-around;
+gap:10px;
+background-color:rgb(227, 197, 227) ;
+}
+.card{
+    width:400px;
+    padding: 10px;
+    height: 300px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    background-color: white;
+    margin-top: 40px;
+    color: black;
+    text-align: center;
+}
+.gold-star{
+    color: orange;
+    font-size: xx-large;
+}
+.initial-circle{
+    display: flex;
+    width:40px;
+    height:40px;
+    border-radius: 50%;
+    background-color: rgb(116, 92, 208);
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.circle-container{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    justify-content: center;   
+}
+.site-footer {
+    background-color:#583150;
+    color: #fff;
+    padding: 20px 20px;
+    width:97.3%;
+}
+.footer-container {
+    
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px; 
+}
+.footer-section {
+    flex: 1 1 250px; 
+    min-width: 250px;
+}
+.footer-section a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-section ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-lastsection {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 20px; 
+    color: white; 
+    width: 100%;
+}
+
+.footer-left p {
+    margin: 0; 
+    font-size: 20px;
+}
+.footer-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+.content-area a{
+    text-decoration: none;
+    color:white;
+}
+</style>
+</head>
+<body>
+<section style="background-color:rgb(227, 197, 227);">
+<header class="home-header">
+    <div class="image-icon">
+    <img src="bueaty_lg2-removebg-preview.png" width="120px" alt="logo"></div>
+        <nav class="navbar">
+            <a href="main.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Portfolio</a>
+            <a href="About.html">About Us</a>
+            <a href="contact.html">Contact </a>
+        </nav>
+        <div class="search-container">
+            <input type="search" placeholder="Search... " class="search-input">
+            <i class="fas fa-search search-icon"></i> 
+            
+        </div>
+        <div class="user-icon">
+        <a href="signup.html" target="_blank">
+        <i class="fa-solid fa-user" style="color: white;" id="userIcon"></i></a>
+    </div>    
+    </header>
+    <section class="container">
+    <div class="content-area">
+    <h2>Quality Bridal Makeup & <br>Hair Styling Services</h2><br>
+    <p>Certified Professionals to Cater Your Bridal Makeup & Hairstyling Needs. </p>
+    <button type="submit" style="background-color: #722463;border-radius: 6px;height:50px;width: 200px;color: white;font-weight: bolder; font-size: larger;"><a href="bridalpackages.html">Request Quote ></a></button></div>
+    <div class="image-area">
+            <img src="face2-removebg-preview.png" alt="Descriptive alt text for the image">
+    </div>
+</div> 
+<div class="navigation-container"><a href="scheduleService.html" class="nav-button left-arrow">  </a><a href="services.html" class="nav-button right-arrow">  </a></div>   
+</section>
+
+    <div class="flex-container">
+    <div class="box text-box">
+    <h1>___<br><BR>BRIDAL<BR> MAKEUP</h1>
+    <a href="scheduleyourservices.html"class="mybutton">BOOK NOW</a></div>
+    <div class="box image-box">
+        <img src="bridel2.jpeg" alt="Box 1 Image">
+    </div>
+    <div class="box text-box">
+    <h1>___<br><BR>PARTY<BR> MAKEUP</h1>
+    <a href="scheduleyourservices.html"class="mybutton">BOOK NOW</a></div>
+    <div class="box image-box">
+        <img src="party w2.jpg" alt="Box 1 Image">
+    </div>
+    <div class="box image-box">
+        <img src="hairst.jpg" alt="Box 1 Image">
+    </div>
+    <div class="box text-box">
+    <h1>___<br><BR>HAIR<BR> STYLING</h1>
+    <a href="scheduleyourservices.html"class="mybutton">BOOK NOW</a></div>
+    <div class="box image-box">
+        <img src="saree drap.jpg" alt="Box 1 Image">
+    </div>
+    <div class="box text-box">
+    <h1>___<br><BR>SAREE<BR> DRAPING</h1>
+    <a href="scheduleyourservices.html"class="mybutton">BOOK NOW</a></div></div>
+    <section class="container1">
+        <div class="image-area1">
+            <img src="makeover-removebg-preview.png" alt="Descriptive alt text for the image">
+    </div>
+    <div class="content-area1">
+    <h1 style="text-align:left;">Why Choose Us?</h1><br>
+    <ul style="font-size: larger;"><li>Industry Standard Quality Products</li>
+        <li>Bridal makeup and hairstyling services provided by friendly certified professionals with advanced techniques.</li>
+        <li>certified bridal makeup and hairstyling professionals at affordable budgets.</li>
+    </ul>
+    </div>
+    </section>
+    <div class="container3">
+    <div class="image-area2">
+    <img src="bueaty_pr2-removebg-preview.png" alt="Descriptive alt text for the image">
+    </div>
+    <section class="container2">
+    <div class="box1 text-box1">
+    <h1>Bridal makeup luxury<br>package</h1>
+    <p>Indulge in Bridal Elegance Experience Our Luxury Makeup<br>Package!</p>
+    <p style="color:white">________________________________________________</p>
+    <h1 style="color: white;">8 Hr<br>Rs.25000 Negotiable</h1>
+    <button class="mybutton2">Request To Book</button>
+    </div>
+    <div class="box1 text-box1">
+    <h1>Bridal makeup Premium<br>package</h1>
+    <p>Indulge in Bridal Elegance Experience Our Luxury Makeup<br>Package!</p>
+    <p style="color:white">________________________________________________</p>
+    <h1 style="color: white;">6 Hr<br>Rs.20000 Negotiable</h1>
+    <button class="mybutton2">Request To Book</button>
+    </div>
+    </section>
+    <div class="image-area2">
+    <img src="bueaty_pr-removebg-preview.png" width="700px" alt="Descriptive alt text for the image">
+    </div></div>
+    <div class="card-container">
+    <div class="card">
+    <h1>4.7</h1>
+    <span class="gold-star">&#9733; &#9733; &#9733; &#9733; &#9733;</span>
+    <h2>Google Overall<br>Rating</h2>
+    <h2>Booking Myna</h2>
+    </div>
+    <div class="card">
+    <div class="circle-container">
+    <div class="initial-circle">M</div><h2>Manoj Ponda</h2></div>
+    <span class="gold-star">&#9733; &#9733; &#9733; &#9733; &#9733;</span><br><br><br>
+    <h2>Very Quick Response with<br> Good Artist</h2>
+    </div>
+    <div class="card">
+    <div class="circle-container">
+    <div class="initial-circle">s</div><h2>Shanvi Sharav</h2></div>
+    <span class="gold-star">&#9733; &#9733; &#9733; &#9733; &#9733;</span><br><br><br>
+    <h2>Very Quick Response with<br> Good Artist</h2>
+    </div>
+    </div>
+</section>
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="main.html">Home</a></li><br>
+                <li><a href="About.html">About</a></li><br>
+                <li><a href="services.html">Services</a></li><br>
+                <li><a href="gallery.html">Portfolio</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#service1">Mission</a></li><br>
+                <li><a href="#service2">Interation</a></li><br>
+                <li><a href="#service3">Features</a></li><br>
+                <li><a href="#service4">Pricing</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Other Links</h3>
+            <ul>
+                <li><a href="#terms">Blog</a></li><br>
+                <li><a href="#privacy">Testimonials</a></li><br>
+                <li><a href="#careers">Privacy Policy</a></li><br>
+                <li><a href="#support">Cancellation</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contact info</h3>
+            <p> <i class="fa fa-map-marker"></i>  8-2-686/DR/9, Banjara Hills, Hyderabad,Telangana 500034</p>
+            <p><a href="mailto:info@example.com"><i class="fas fa-envelope"></i>    bookingmyna@gmail.com</a></p>
+            <p><a href="tel:+15551234567"> 
+                  +1 (555) 123-4567</a></p>
+           </div>
+           <p>__________________________________________________________________________________________________________________________________________________________________</p>
+      <div class="footer-lastsection">
+        <div class="footer-left"><p>&copy 2008 - 2025 Makeover Booking Service. All Rights Reserved</p> </div>
+        <div class="footer-right"><i class="fab fa-instagram-square" style="color: white;font-size: xx-large;"></i></a>
+        <a href="twitter.com" style="color: white;" target="_blank" aria-label="Twitter"><i class="fab fa-twitter" style="font-size: 28px;"></i></a>
+        <a href="instagram.com" style="color:white;font-size: xx-large;" target="_blank" aria-label="Instagram"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="facebook.com" style="color: white;font-size: xx-large;"  target="_blank" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a></div>
+    </div>
+    </div>
+</footer>
+    
+    
+</body>
+</html>
